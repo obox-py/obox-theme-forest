@@ -1,0 +1,61 @@
+{
+  "name": "forest",
+  "version": "1.0.0",
+  "mode": "light",
+  "colors": {
+    "bgCanvas": "#F1F6F2",
+    "bgSurface": "#FCFDFB",
+    "bgSubtle": "#E4EFE6",
+    "bgSidebar": "#EAF2EB",
+    "borderHairline": "#D3E3D7",
+    "borderStrong": "#AFC8B6",
+    "textPrimary": "#143022",
+    "textSecondary": "#365645",
+    "textMuted": "#587867",
+    "accent": "#1B6B46",
+    "accentHover": "#145336",
+    "accentSoft": "#DFF2E7",
+    "accentFg": "#FFFFFF",
+    "success": "#15803D",
+    "successSoft": "#DCFCE7",
+    "warning": "#A16207",
+    "warningSoft": "#FEF9C3",
+    "danger": "#B91C1C",
+    "dangerSoft": "#FEE2E2",
+    "info": "#0F766E",
+    "infoSoft": "#CCFBF1",
+    "chartSecondary": "#B7D1BE"
+  },
+  "metrics": {
+    "radiusSm": 8,
+    "radiusMd": 12,
+    "radiusLg": 16,
+    "controlHeights": {
+      "xs": 30,
+      "sm": 34,
+      "md": 42,
+      "lg": 48
+    },
+    "inputHeight": 42,
+    "sidebarWidth": 272,
+    "contentMaxWidth": 1200,
+    "cardPadding": 22,
+    "margin": 20,
+    "gap": 16,
+    "shadowCard": "0 2px 6px rgba(20, 48, 34, 0.05)",
+    "shadowOverlay": "0 20px 40px -12px rgba(20, 48, 34, 0.18)",
+    "fontFamily": "HarmonyOS Sans SC",
+    "fontSizes": {
+      "h1": 36,
+      "h2": 24,
+      "h3": 18,
+      "body": 15,
+      "small": 13,
+      "micro": 12
+    },
+    "motion": 190,
+    "displayFont": "HarmonyOS Sans SC",
+    "bodyFont": "HarmonyOS Sans SC",
+    "monoFont": "HarmonyOS Sans SC"
+  }
+}
